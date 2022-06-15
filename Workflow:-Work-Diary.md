@@ -26,3 +26,23 @@ Asked Karen to order another extension cord/surge
 Friday, June 10:
 Re-edited 271v_3
 Finished editing 272r with Professor Smith
+
+Mon-Tues, June 13:
+Began editing 272v
+1st Julia Workshop did two workshops on how to write code in Julia.
+
+Tuesday, June 14:
+9am meeting with Oxford professor
+10am meeting with Professor Perry
+12pm Weekly Weiss lunch
+1:30pm 2nd Julia workshop
+edited grammar of 272v - still need to tag
+read Ch. 1 of Singer of Tales
+
+Wednesday, June 15:
+did 3rd Julia workshop
+Edited 272v_5 and _6 - tagged some more, still more to go
+added name and ethnic issue entries to the hmt-authlists page
+ordered Smyth from amazon and sent receipt to Ms. Girard
+placed a funding request for Singer of Tales
+began Ch. 2 of Singer of Tales
