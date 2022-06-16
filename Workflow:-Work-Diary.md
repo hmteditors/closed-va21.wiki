@@ -1,17 +1,17 @@
 Summer ’22 Work Diary
 
 Monday, June 6:
-Met with Professor Smith
-Began indexing Iliad text
-Started reading Book 21
-Started reading Schufreider Wauke and Smith article
+- Met with Professor Smith\n
+- Began indexing Iliad text\n
+- Started reading Book 21\n
+- Started reading Schufreider Wauke and Smith article\n
 
 Tuesday, June 7:
-Finished reading Iliad 21
-Requested a copy of Smyth Grammar text
-Finished reading Smith Article
-Created a google form to send out to people
-Indexed Iliad text
+- Finished reading Iliad 21
+- Requested a copy of Smyth Grammar text
+- Finished reading Smith Article
+- Created a google form to send out to people
+- Indexed Iliad text
 
 Wednesday, June 8:
 Finished Indexing Iliad 21 text
