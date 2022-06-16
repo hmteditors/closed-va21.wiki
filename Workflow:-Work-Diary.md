@@ -1,54 +1,55 @@
 Summer ’22 Work Diary
 
 Monday, June 6:
-- Met with Professor Smith
-- Began indexing Iliad text
-- Started reading Book 21
-- Started reading Schufreider Wauke and Smith article
+    - Met with Professor Smith
+    - Began indexing Iliad text
+    - Started reading Book 21
+    - Started reading Schufreider Wauke and Smith article
 
 Tuesday, June 7:
-- Finished reading Iliad 21
-- Requested a copy of Smyth Grammar text
-- Finished reading Smith Article
-- Created a google form to send out to people
-- Indexed Iliad text
+    - Finished reading Iliad 21
+    - Requested a copy of Smyth Grammar text
+    - Finished reading Smith Article
+    - Created a google form to send out to people
+    - Indexed Iliad text
 
 Wednesday, June 8:
-- Finished Indexing Iliad 21 text
-- Began fixing errors on Iliad 21 - made it through lines 21.1-35
-- Began reading the TW Allen article
-- Finished writing my paragraph on the thesis connection
+    - Finished Indexing Iliad 21 text
+    - Began fixing errors on Iliad 21 - made it through lines 21.1-35
+    - Began reading the TW Allen article
+    - Finished writing my paragraph on the thesis connection
 
 Thursday, June 9:
-- Finished reading the TW Allen article
-- Asked Karen to order another extension cord/surge 
+    - Finished reading the TW Allen article
+    - Asked Karen to order another extension cord/surge 
 
 Friday, June 10:
-- Re-edited 271v_3
-- Finished editing 272r with Professor Smith
+    - Re-edited 271v_3
+    - Finished editing 272r with Professor Smith
 
 Monday, June 13:
-- Began editing 272v
-- 1st Julia Workshop did two workshops on how to write code in Julia
-- Began Singer of Tales' introduction
+    - Began editing 272v
+    - 1st Julia Workshop did two workshops on how to write code in Julia
+    - Began Singer of Tales' introduction
 
 Tuesday, June 14:
-- 9am meeting with Oxford professor
-- 10am meeting with Professor Perry
-- 12pm Weekly Weiss lunch
-- 1:30pm 2nd Julia workshop
-- edited grammar of 272v - still need to tag
-- read Ch. 1 of Singer of Tales
+    - 9am meeting with Oxford professor
+    - 10am meeting with Professor Perry
+    - 12pm Weekly Weiss lunch
+    - 1:30pm 2nd Julia workshop
+    - edited grammar of 272v - still need to tag
+    - read Ch. 1 of Singer of Tales
 
 Wednesday, June 15:
-- did 3rd Julia workshop
-- Edited 272v_5 and _6 - tagged some more, still more to go
-- added name and ethnic issue entries to the hmt-authlists page
-- ordered Smyth from amazon and sent receipt to Ms. Girard
-- placed a funding request for Singer of Tales
-- began Ch. 2 of Singer of Tales
+    - did 3rd Julia workshop
+    - Edited 272v_5 and _6 - tagged some more, still more to go
+    - added name and ethnic issue entries to the hmt-authlists page
+    - ordered Smyth from amazon and sent receipt to Ms. Girard
+    - placed a funding request for Singer of Tales
+    - began Ch. 2 of Singer of Tales
 
 Thursday, June 16:
-- Wrote the Pluto notebook that analyzes Everett's speech using a histogram on word length.
-- Worked out with Diane Girard how to submit a receipt for reimbursement
-- Submitted Laistrygonians as place/ethnic group issue in github
+    - Wrote the Pluto notebook that analyzes Everett's speech using a histogram on word length.
+    - Worked out with Diane Girard how to submit a receipt for reimbursement
+    - Submitted Laistrygonians as place/ethnic group issue in github
+    - Did the Markdown tutorial online
