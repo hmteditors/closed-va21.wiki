@@ -46,3 +46,6 @@ added name and ethnic issue entries to the hmt-authlists page
 ordered Smyth from amazon and sent receipt to Ms. Girard
 placed a funding request for Singer of Tales
 began Ch. 2 of Singer of Tales
+
+Thursday, June 16:
+Wrote the Pluto notebook that analyzes Everett's speech using a historgram on word length.
