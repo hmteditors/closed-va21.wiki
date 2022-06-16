@@ -53,3 +53,4 @@ Thursday, June 16:
 - Worked out with Diane Girard how to submit a receipt for reimbursement
 - Submitted Laistrygonians as place/ethnic group issue in github
 - Did the Markdown tutorial online
+- Ordered a copy of Singer of Tales (funding application was approved)
