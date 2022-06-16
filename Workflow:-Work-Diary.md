@@ -48,4 +48,6 @@ placed a funding request for Singer of Tales
 began Ch. 2 of Singer of Tales
 
 Thursday, June 16:
-Wrote the Pluto notebook that analyzes Everett's speech using a historgram on word length.
+Wrote the Pluto notebook that analyzes Everett's speech using a histogram on word length.
+Worked out with Diane Girard how to submit a receipt for reimbursement
+Submitted Laistrygonians as an issue in github
