@@ -58,9 +58,10 @@ Thursday, June 16:
 Friday, June 17:
 - finished Chapter 2 and began Chapter 3 of Singer of Tales
 - went over interesting scholia with Prof. Smith
-- edited some main scholia of 273r
+- edited main scholia thru 273r_8
 - fixed some of my own tagging issues in the scholia
 - began reading Graeme Bird's article
 
 Sunday, June 18: (working a bit today because I have Thursday off)
 - finished Graeme Bird Article
+- edited more scholia on 273r
