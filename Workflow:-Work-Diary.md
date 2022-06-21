@@ -74,8 +74,9 @@ Monday, June 20:(worked 3 hours today because I have Thursday off)
 - edited the interior, exterior and a few interlinear scholia on 273r
 
 Tuesday, June 21:
-- finished editing 273r and almost finished main scholia on 273v
+- finished editing 273r
 - met with Professor Smith pre-lunch
 - Tuesday Weiss lunch
 - met with Professor Smith again
 - picked up book packages and sorted out reimbursement with Diane Girard
+- finished editing all scholia on 273v
