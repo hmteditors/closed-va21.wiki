@@ -64,4 +64,9 @@ Friday, June 17:
 
 Sunday, June 18: (working a bit today because I have Thursday off)
 - finished Graeme Bird Article
-- edited more scholia on 273r
+- edited rest of main scholia on 273r
+
+Monday, June 19:
+- finished up through Ch. 4 of Singer of Tales
+- tagged all instances of Πηλαγων (because its the same as Πηλεγων)
+
