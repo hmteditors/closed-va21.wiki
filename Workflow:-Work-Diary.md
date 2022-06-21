@@ -62,11 +62,14 @@ Friday, June 17:
 - fixed some of my own tagging issues in the scholia
 - began reading Graeme Bird's article
 
-Sunday, June 18: (working a bit today because I have Thursday off)
+Sunday, June 19: (worked 3 hours today because I have Thursday off)
 - finished Graeme Bird Article
 - edited rest of main scholia on 273r
 
-Monday, June 19:
+Monday, June 20:(worked 3 hours today because I have Thursday off)
 - finished up through Ch. 4 of Singer of Tales
 - tagged all instances of Πηλαγων (because its the same as Πηλεγων)
+- added Asteropaeus' father as an issue
+- submitted the missing names/ethnic groups as issues from scholia on 272v and 273r
+- edited the interior, exterior and a few interlinear scholia on 273r
 
