@@ -73,3 +73,9 @@ Monday, June 20:(worked 3 hours today because I have Thursday off)
 - submitted the missing names/ethnic groups as issues from scholia on 272v and 273r
 - edited the interior, exterior and a few interlinear scholia on 273r
 
+Tuesday, June 21:
+- finished editing 273r and almost finished main scholia on 273v
+- met with Professor Smith pre-lunch
+- Tuesday Weiss lunch
+- met with Professor Smith again
+- picked up book packages and sorted out reimbursement with Diane Girard
