@@ -80,3 +80,7 @@ Tuesday, June 21:
 - met with Professor Smith again
 - picked up book packages and sorted out reimbursement with Diane Girard
 - finished editing all scholia on 273v
+
+Wednesday, June 22:
+- edited 274r
+- plotted the most common terms in scholia
