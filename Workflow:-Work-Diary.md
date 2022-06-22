@@ -82,5 +82,6 @@ Tuesday, June 21:
 - finished editing all scholia on 273v
 
 Wednesday, June 22:
-- edited 274r
+- edited all scholia 274r
 - plotted the most common terms in scholia
+- added geographic name issues to the hmt-authlists repository for the seas in scholion 273v_6
