@@ -109,3 +109,4 @@ Tuesday, July 5
 
 Wednesday, July 6:
 - finished editing all the scholia in Book 21!! Yay!!
+- updated work diary
