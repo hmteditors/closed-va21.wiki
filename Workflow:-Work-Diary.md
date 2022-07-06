@@ -113,3 +113,4 @@ Wednesday, July 6:
 - finished editing all the scholia in Book 21!! Yay!!
 - updated work diary
 - added + resolved the rest of the personal name/geographic locations issues
+- went over line numbers of exterior scholia on 275v
