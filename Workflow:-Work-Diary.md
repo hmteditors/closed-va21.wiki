@@ -106,6 +106,8 @@ Friday, July 1:
 
 Tuesday, July 5
 - edited up through all of 280v
+- met with Professor Smith on topic modeling
+- Prof. Smith answered some editing questions from last week, updated those edits
 
 Wednesday, July 6:
 - finished editing all the scholia in Book 21!! Yay!!
