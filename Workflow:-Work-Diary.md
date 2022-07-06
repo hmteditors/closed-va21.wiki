@@ -85,3 +85,6 @@ Wednesday, June 22:
 - edited all scholia 274r
 - plotted the most common terms in scholia
 - added geographic name issues to the hmt-authlists repository for the seas in scholion 273v_6
+
+Wednesday, July 6:
+- finished editing all the scholia in Book 21!! Yay!!
