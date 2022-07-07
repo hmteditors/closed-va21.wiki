@@ -114,3 +114,7 @@ Wednesday, July 6:
 - updated work diary
 - added + resolved the rest of the personal name/geographic locations issues
 - went over line numbers of exterior scholia on 275v
+
+Thursday, July 7:
+- Created wiki page about issues with the validating notebook
+- created wiki page of unidentifiable marks for others to help us with
