@@ -120,3 +120,4 @@ Thursday, July 7:
 - Created wiki page of unidentifiable marks for others to help us with
 - Met with Professor Smith & set up schedule for scholia reading sessions
 - Created bifolio images for all of VB 21
+- Edited Iliad lines 327-426
