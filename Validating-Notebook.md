@@ -1,3 +1,3 @@
 Hi Professor Smith,
 
-Here is the issue in the validating notebook. For me, the only time the 'load/reload' button works is when I upload the va21 folder into it. After that, in order to refresh the page with my new edits, I have to switch folios (i.e. if I made changes to 275r, I need to click on another folio, then go back to 275r to see those changes on the dashboard). The load/reload button does not update the page with changes.
+Here is the issue in the validating notebook. For me, the only time the 'load/update data' button works is when I upload the va21 folder into it. After that, in order to refresh the page with my new edits, I have to switch folios (i.e. if I made changes to 275r, I need to click on another folio, then go back to 275r to see those changes on the dashboard). Clicking the button does not update the page with changes.
