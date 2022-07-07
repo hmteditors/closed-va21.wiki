@@ -10,5 +10,8 @@ Hi! Here is a list of marks/abbreviations that we don't recognize:
 3.) urn:cite2:hmt:vaimg.2017a:VA277RN_0447@0.5571,0.4368,0.04937,0.01494
 - What is this word?
 
-4.) urn:cite2:hmt:vaimg.2017a:VA277RN_0447@0.5444,0.4696,0.1048,0.01342
+4.) urn:cite2:hmt:vaimg.2017a:VA277RN_0447@0.1369,0.3950,0.04882,0.02393
+- What could the abbreviation ση mean?
+
+5.) urn:cite2:hmt:vaimg.2017a:VA277RN_0447@0.5444,0.4696,0.1048,0.01342
 - What is the word in this interlinear that's covered by the ρ in the main text?
