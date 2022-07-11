@@ -121,3 +121,14 @@ Thursday, July 7:
 - Met with Professor Smith & set up schedule for scholia reading sessions
 - Created bifolio images for all of VB 21
 - Edited Iliad lines 327-426
+
+Friday, July 8:
+- Edited through line 529
+- Played around with the Eustathius topic model
+
+Monday, July 11:
+- 10am thesis meeting with Professor Perry
+- 11am meeting with Professor Smith
+- 1pm help pack for Cantor art gallery (not needed after all :( )
+- finished editing VA 21 main text
+
