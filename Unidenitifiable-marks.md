@@ -15,3 +15,6 @@ Hi! Here is a list of marks/abbreviations that we don't recognize:
 
 5.) urn:cite2:hmt:vaimg.2017a:VA277RN_0447@0.5444,0.4696,0.1048,0.01342
 - What is the word in this interlinear that's covered by the ρ in the main text?
+
+6.) urn:cite2:hmt:vaimg.2017a:VA280VN_0782@0.4342,0.4609,0.05730,0.01978
+- What are the two letters above the δ and how do they fit into this scholion?
