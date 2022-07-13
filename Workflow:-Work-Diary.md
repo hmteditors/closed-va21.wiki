@@ -145,4 +145,4 @@ Wendesday, July 13:
 - discussed VA21 editing questions in meeting and made all necessary fixes
 - added title issue to VA21 repo
 - added new entry to 'unidentifiable marks' wiki
-- indexed VB 51r and 52v
+- indexed VB 51r and 51v
