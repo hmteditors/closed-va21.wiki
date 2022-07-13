@@ -139,4 +139,10 @@ Tuesday, July 12:
 
 Wendesday, July 13:
 - checked bifolio coverage for book 4 of the VB (its all there)
-
+- met with Professor Smith
+- planned tomorrow's scholia reading session
+- practiced 3MT
+- discussed VA21 editing questions in meeting and made all necessary fixes
+- added title issue to VA21 repo
+- added new entry to 'unidentifiable marks' wiki
+- indexed VB 51r and 52v
