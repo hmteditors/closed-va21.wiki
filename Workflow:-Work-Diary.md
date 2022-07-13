@@ -132,3 +132,11 @@ Monday, July 11:
 - 1pm help pack for Cantor art gallery (not needed after all :( )
 - finished editing VA 21 main text
 
+Tuesday, July 12:
+- found and fixed all possible tagging errors in the scholia 
+(the ones I left behind because I couldn't figure them out have been noted in my sticky note)
+- topic modeled the gettysburg notebook with the updated topic modelling system
+
+Wendesday, July 13:
+- checked bifolio coverage for book 4 of the VB (its all there)
+
