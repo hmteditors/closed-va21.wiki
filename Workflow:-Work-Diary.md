@@ -146,3 +146,8 @@ Wendesday, July 13:
 - added title issue to VA21 repo
 - added new entry to 'unidentifiable marks' wiki
 - indexed VB 51r and 51v
+
+Thursday, June 14:
+- practiced 3MT
+- hosted scholia reading session
+- began watching HMT Imaging the Iliad documentary
