@@ -151,3 +151,6 @@ Thursday, June 14:
 - practiced 3MT
 - hosted scholia reading session
 - began watching HMT Imaging the Iliad documentary
+- emailed Professor Ebbott about VA facsimile
+- finished VA book 21 edits
+- edited a scholion on 51r
