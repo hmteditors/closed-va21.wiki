@@ -174,3 +174,6 @@ Tuesday, June 19:
 - tuesday lunch and 3 minute thesis
 - met with Professor Ebbott
 - updated work diary
+- finished reading book 4 in English
+- emailed EdTech about setting up Canva appointment
+- finished Imaging the Iliad documentary
