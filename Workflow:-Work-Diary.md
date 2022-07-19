@@ -154,3 +154,23 @@ Thursday, June 14:
 - emailed Professor Ebbott about VA facsimile
 - finished VA book 21 edits
 - edited a scholion on 51r
+
+Friday, June 15:
+- practiced 3MT and wrote notes
+- looked at VA facsimile with Profs. Smith and Ebbott
+- met with Professor Machado
+- topic modeled Eustathius 21
+
+Monday, June 18:
+- made edits to 3MT
+- created 3MT slide
+- analyzed Eustathius 21 topic model
+- topic modeled all 24 books of Eustathius + began analysis
+- met with Dr. Cashman about Fulbright
+
+Tuesday, June 19:
+- analyzed Eustathius topic model
+- edited and rehearsed 3 minute thesis
+- tuesday lunch and 3 minute thesis
+- met with Professor Ebbott
+- updated work diary
