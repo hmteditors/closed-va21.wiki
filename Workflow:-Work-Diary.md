@@ -147,7 +147,7 @@ Wendesday, July 13:
 - added new entry to 'unidentifiable marks' wiki
 - indexed VB 51r and 51v
 
-Thursday, June 14:
+Thursday, July 14:
 - practiced 3MT
 - hosted scholia reading session
 - began watching HMT Imaging the Iliad documentary
@@ -155,20 +155,20 @@ Thursday, June 14:
 - finished VA book 21 edits
 - edited a scholion on 51r
 
-Friday, June 15:
+Friday, July 15:
 - practiced 3MT and wrote notes
 - looked at VA facsimile with Profs. Smith and Ebbott
 - met with Professor Machado
 - topic modeled Eustathius 21
 
-Monday, June 18:
+Monday, July 18:
 - made edits to 3MT
 - created 3MT slide
 - analyzed Eustathius 21 topic model
 - topic modeled all 24 books of Eustathius + began analysis
 - met with Dr. Cashman about Fulbright
 
-Tuesday, June 19:
+Tuesday, July 19:
 - analyzed Eustathius topic model
 - edited and rehearsed 3 minute thesis
 - tuesday lunch and 3 minute thesis
@@ -177,3 +177,6 @@ Tuesday, June 19:
 - finished reading book 4 in English
 - emailed EdTech about setting up Canva appointment
 - finished Imaging the Iliad documentary
+
+Wednesday, July 20:
+- drafted abstract for the academic symposium
